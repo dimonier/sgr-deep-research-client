@@ -1,0 +1,10 @@
+[project]
+name = "sgr-deep-research-client"
+version = "0.1.0"
+description = "SGR Deep Research Client"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=5.49.1",
+    "openai>=1.0.0",
+]
